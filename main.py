@@ -1,3 +1,7 @@
+# Adding ASCII art as logo
+import art
+print(art.logo)
+
 # Creating addition, subtraction, multiplication and division functions
 def add(n1, n2):
     return n1 + n2
