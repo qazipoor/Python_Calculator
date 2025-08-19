@@ -1,6 +1,9 @@
 # Python_Calculator
 🧮 Simple Calculator App
 
+![Python_Calculator](https://github.com/user-attachments/assets/2a16419e-c2e9-4a96-91b8-1ef0662ac40f)
+
+
 A lightweight and extensible calculator built with Python 3.
 This project demonstrates clean code practices, modular design, and serves as a foundation for building more advanced applications.
 
@@ -26,7 +29,7 @@ Language: Python 3.x
 
 Clone the repository:
 
-git clone https://github.com/qazipoor/Python_Calculator.git
+git clone https://github.com/qazipoor/Python_Calculator.git \
 cd Python_Calculator
 
 🚀 Usage
@@ -38,20 +41,20 @@ python main.py
 
 Follow the prompts in the terminal:
 
-=======================
-   Simple Calculator
-=======================
-Enter first number: 12
-Choose operation (+, -, *, /): -
-Enter second number: 8
+======================= \
+   Simple Calculator \
+======================= \
+Enter first number: 12 \
+Choose operation (+, -, *, /): - \
+Enter second number: 8 \
 Result: 4
 
-📂 Project Structure
-calculator-app/
-│
-├── main.py      # Main program file
-├── README.md          # Project documentation
-├── art.py             # ASCII Art code used as a logo in the app
+📂 Project Structure \
+calculator-app/ \
+│ \
+├── main.py      # Main program file \
+├── README.md          # Project documentation \
+├── art.py             # ASCII Art code used as a logo in the app \
 └── LICENSE            # License file (MIT by default)
 
 🚧 Roadmap
